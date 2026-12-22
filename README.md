@@ -29,7 +29,7 @@ I enjoy learning by making: asking questions of data, building practical tools, 
 - **AI & machine learning:** generative AI, prompt engineering, and agent-based systems
 - **Currently building toward:** more practical analytics and AI projects grounded in real-world needs
 
-## Skills & toolkit
+## Skills
 
 *Tools and topics I use or am actively learning; this is a snapshot of my journey, not a claim of mastery.*
 
@@ -71,7 +71,7 @@ An AI assistant that brings document retrieval and specialized agents together t
 ### [Cynaris Data Analyst Internship](https://github.com/MohammadAbrarAlam/cynaris-internship-Abrar)
 A record of internship work centered on real-world projects, data analysis, visualization, and industry practices.
 
-## 🎓 Education & learning journey
+## Education
 
 - **Education:** B.Tech in Computer Science & Engineering.
 - **Practical experience:** Data Analyst internship work documented in the [Cynaris internship repository](https://github.com/MohammadAbrarAlam/cynaris-internship-Abrar).
