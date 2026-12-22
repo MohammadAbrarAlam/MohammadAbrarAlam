@@ -4,7 +4,7 @@
 
 <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Python+Developer;AI+%26+GenAI+Enthusiast"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Python+Developer;AI+%26+GenAI+Enthusiast" alt="Animated text: Aspiring Data Analyst, Python Developer, AI and GenAI Enthusiast" /></a>
 
-**B.Tech in Computer Science & Engineering** · India
+**B.Tech in Computer Science & Engineering**
 
 <a href="https://www.linkedin.com/in/abraralam2004"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Abrar on LinkedIn" /></a>
 <a href="https://github.com/MohammadAbrarAlam"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit Abrar's GitHub profile" /></a>
